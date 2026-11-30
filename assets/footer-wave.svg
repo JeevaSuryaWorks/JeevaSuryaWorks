@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#bb9af7" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="fWave2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#7aa2f7" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#7dcfff" stop-opacity="0.3" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="1200" height="130" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes fShift1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-50px); }
+    }
+    @keyframes fShift2 {
+      0%, 100% { transform: translateX(-35px); }
+      50% { transform: translateX(35px); }
+    }
+    .fw1 { animation: fShift1 8s ease-in-out infinite; }
+    .fw2 { animation: fShift2 11s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="130" fill="#13141f" />
+    <g class="fw2">
+      <path d="M-100,45 C200,85 400,15 650,55 C900,95 1100,25 1350,55 L1350,140 L-100,140 Z" fill="url(#fWave2)" />
+    </g>
+    <g class="fw1">
+      <path d="M-100,65 C180,25 420,95 680,55 C940,15 1120,85 1350,55 L1350,140 L-100,140 Z" fill="url(#fWave1)" />
+    </g>
+    <text x="600" y="76" text-anchor="middle" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="16" font-weight="600" fill="#ffffff" letter-spacing="0.6">
+      ✨ Thanks for stopping by — let's build something extraordinary together!
+    </text>
+  </g>
+</svg>

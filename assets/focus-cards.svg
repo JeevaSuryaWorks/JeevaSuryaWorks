@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16161e" />
+      <stop offset="100%" stop-color="#1f2335" />
+    </linearGradient>
+    <linearGradient id="c1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7aa2f7" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+    <linearGradient id="c2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bb9af7" />
+      <stop offset="100%" stop-color="#7aa2f7" />
+    </linearGradient>
+    <linearGradient id="c3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ece6a" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+    <linearGradient id="c4Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0af68" />
+      <stop offset="100%" stop-color="#f7768e" />
+    </linearGradient>
+    <filter id="cardGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes floatCard1 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes floatCard2 {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes pulseBar {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    .card1 { animation: floatCard1 4.5s ease-in-out infinite; }
+    .card2 { animation: floatCard2 4.5s ease-in-out infinite 0.6s; }
+    .card3 { animation: floatCard1 4.5s ease-in-out infinite 1.2s; }
+    .card4 { animation: floatCard2 4.5s ease-in-out infinite 1.8s; }
+    .bar { animation: pulseBar 3s ease-in-out infinite; }
+    .title { font-family: 'Segoe UI', Ubuntu, sans-serif; font-size: 15px; font-weight: 700; fill: #c0caf5; }
+    .desc { font-family: 'Segoe UI', Ubuntu, sans-serif; font-size: 12px; fill: #9aa5ce; }
+    .tag { font-family: 'Fira Code', monospace; font-size: 10.5px; font-weight: 600; }
+  </style>
+
+  <!-- Card 1: AI/ML Pipelines -->
+  <g class="card1" transform="translate(10, 14)">
+    <rect x="0" y="0" width="212" height="190" rx="14" fill="url(#cardBg)" stroke="url(#c1Grad)" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect class="bar" x="16" y="14" width="46" height="4" rx="2" fill="url(#c1Grad)" filter="url(#cardGlow)" />
+    <text x="16" y="48" font-size="24">🤖</text>
+    <text x="16" y="82" class="title">AI &amp; ML Pipelines</text>
+    <text x="16" y="104" class="desc">End-to-end predictive models,</text>
+    <text x="16" y="121" class="desc">LLMs, Computer Vision &amp;</text>
+    <text x="16" y="138" class="desc">scalable model deployment.</text>
+    <rect x="16" y="156" width="112" height="22" rx="6" fill="#7aa2f7" fill-opacity="0.15" />
+    <text x="24" y="171" class="tag" fill="#7dcfff">PyTorch • TF</text>
+  </g>
+
+  <!-- Card 2: Full-Stack Cloud -->
+  <g class="card2" transform="translate(239, 14)">
+    <rect x="0" y="0" width="212" height="190" rx="14" fill="url(#cardBg)" stroke="url(#c2Grad)" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect class="bar" x="16" y="14" width="46" height="4" rx="2" fill="url(#c2Grad)" filter="url(#cardGlow)" />
+    <text x="16" y="48" font-size="24">⚡</text>
+    <text x="16" y="82" class="title">Full-Stack Cloud</text>
+    <text x="16" y="104" class="desc">High-performance web apps</text>
+    <text x="16" y="121" class="desc">with React, Next.js, Node.js,</text>
+    <text x="16" y="138" class="desc">NestJS &amp; FastAPI backends.</text>
+    <rect x="16" y="156" width="124" height="22" rx="6" fill="#bb9af7" fill-opacity="0.15" />
+    <text x="24" y="171" class="tag" fill="#bb9af7">Next.js • AWS</text>
+  </g>
+
+  <!-- Card 3: Cross-Platform Mobile -->
+  <g class="card3" transform="translate(468, 14)">
+    <rect x="0" y="0" width="212" height="190" rx="14" fill="url(#cardBg)" stroke="url(#c3Grad)" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect class="bar" x="16" y="14" width="46" height="4" rx="2" fill="url(#c3Grad)" filter="url(#cardGlow)" />
+    <text x="16" y="48" font-size="24">📱</text>
+    <text x="16" y="82" class="title">Mobile Engineering</text>
+    <text x="16" y="104" class="desc">Performant, fluid mobile</text>
+    <text x="16" y="121" class="desc">experiences engineered for</text>
+    <text x="16" y="138" class="desc">iOS and Android devices.</text>
+    <rect x="16" y="156" width="126" height="22" rx="6" fill="#9ece6a" fill-opacity="0.15" />
+    <text x="24" y="171" class="tag" fill="#9ece6a">React Native</text>
+  </g>
+
+  <!-- Card 4: Data Analytics -->
+  <g class="card4" transform="translate(697, 14)">
+    <rect x="0" y="0" width="212" height="190" rx="14" fill="url(#cardBg)" stroke="url(#c4Grad)" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect class="bar" x="16" y="14" width="46" height="4" rx="2" fill="url(#c4Grad)" filter="url(#cardGlow)" />
+    <text x="16" y="48" font-size="24">📊</text>
+    <text x="16" y="82" class="title">Data Analytics</text>
+    <text x="16" y="104" class="desc">Exploratory data analysis,</text>
+    <text x="16" y="121" class="desc">automated ETL pipelines &amp;</text>
+    <text x="16" y="138" class="desc">actionable visual insights.</text>
+    <rect x="16" y="156" width="134" height="22" rx="6" fill="#e0af68" fill-opacity="0.15" />
+    <text x="24" y="171" class="tag" fill="#e0af68">Pandas • NumPy</text>
+  </g>
+</svg>
