@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gearBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13141f" />
+      <stop offset="100%" stop-color="#1c2033" />
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+    <linearGradient id="gPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7" />
+      <stop offset="100%" stop-color="#7aa2f7" />
+    </linearGradient>
+    <linearGradient id="gGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9ece6a" />
+      <stop offset="100%" stop-color="#7dcfff" />
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e0af68" />
+      <stop offset="100%" stop-color="#f7768e" />
+    </linearGradient>
+    <filter id="gGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes subtleBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    .linePulse { animation: pulseLine 3s ease-in-out infinite; }
+    .bob1 { animation: subtleBob 4s ease-in-out infinite; }
+    .bob2 { animation: subtleBob 4s ease-in-out infinite 0.5s; }
+    .bob3 { animation: subtleBob 4s ease-in-out infinite 1s; }
+    .bob4 { animation: subtleBob 4s ease-in-out infinite 1.5s; }
+    .label { font-family: 'Fira Code', monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; }
+    .val { font-family: 'Segoe UI', Ubuntu, sans-serif; font-size: 14px; font-weight: 600; fill: #c0caf5; }
+    .sub { font-family: 'Segoe UI', Ubuntu, sans-serif; font-size: 12px; fill: #9aa5ce; }
+  </style>
+
+  <!-- Card 1: OS -->
+  <g class="bob1" transform="translate(10, 12)">
+    <rect x="0" y="0" width="430" height="90" rx="12" fill="url(#gearBg)" stroke="url(#gBlue)" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect class="linePulse" x="0" y="16" width="4" height="58" rx="2" fill="url(#gBlue)" filter="url(#gGlow)" />
+    <text x="22" y="34" font-size="22">💻</text>
+    <text x="58" y="28" class="label" fill="#7dcfff">OPERATING SYSTEM</text>
+    <text x="58" y="50" class="val">Windows &amp; Linux</text>
+    <text x="58" y="70" class="sub">WSL2 / Ubuntu dual-environment workflow</text>
+  </g>
+
+  <!-- Card 2: Editor -->
+  <g class="bob2" transform="translate(460, 12)">
+    <rect x="0" y="0" width="430" height="90" rx="12" fill="url(#gearBg)" stroke="url(#gPurple)" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect class="linePulse" x="0" y="16" width="4" height="58" rx="2" fill="url(#gPurple)" filter="url(#gGlow)" />
+    <text x="22" y="34" font-size="22">⚙️</text>
+    <text x="58" y="28" class="label" fill="#bb9af7">CODE EDITOR</text>
+    <text x="58" y="50" class="val">Visual Studio Code</text>
+    <text x="58" y="70" class="sub">Customized Tokyo Night &amp; Material themes</text>
+  </g>
+
+  <!-- Card 3: Terminal -->
+  <g class="bob3" transform="translate(10, 118)">
+    <rect x="0" y="0" width="430" height="90" rx="12" fill="url(#gearBg)" stroke="url(#gGreen)" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect class="linePulse" x="0" y="16" width="4" height="58" rx="2" fill="url(#gGreen)" filter="url(#gGlow)" />
+    <text x="22" y="34" font-size="22">🚀</text>
+    <text x="58" y="28" class="label" fill="#9ece6a">TERMINAL &amp; SHELL</text>
+    <text x="58" y="50" class="val">PowerShell &amp; Zsh</text>
+    <text x="58" y="70" class="sub">Supercharged with Starship prompt</text>
+  </g>
+
+  <!-- Card 4: AI Tooling -->
+  <g class="bob4" transform="translate(460, 118)">
+    <rect x="0" y="0" width="430" height="90" rx="12" fill="url(#gearBg)" stroke="url(#gAmber)" stroke-opacity="0.55" stroke-width="1.3" />
+    <rect class="linePulse" x="0" y="16" width="4" height="58" rx="2" fill="url(#gAmber)" filter="url(#gGlow)" />
+    <text x="22" y="34" font-size="22">🧠</text>
+    <text x="58" y="28" class="label" fill="#e0af68">AI TOOLING &amp; RUNTIME</text>
+    <text x="58" y="50" class="val">Gemini • PyTorch • Jupyter</text>
+    <text x="58" y="70" class="sub">Reproducible Dockerized ML containers</text>
+  </g>
+</svg>

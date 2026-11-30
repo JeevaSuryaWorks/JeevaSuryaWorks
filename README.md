@@ -176,12 +176,9 @@
 <details>
   <summary><b>💻 Development Setup &amp; Gear (Click to expand)</b></summary>
   <br/>
-  <ul>
-    <li>💻 <b>OS</b>: Windows &amp; Linux (WSL2 / Ubuntu)</li>
-    <li>⚙️ <b>Editor</b>: VS Code with customized Tokyo Night / Material themes</li>
-    <li>🚀 <b>Terminal</b>: PowerShell / Zsh with Starship prompt</li>
-    <li>🧠 <b>AI Tooling</b>: Gemini, PyTorch, Jupyter Notebooks &amp; Docker containers</li>
-  </ul>
+  <div align="center">
+    <img src="./assets/setup-gear.svg" width="96%" alt="Development Setup &amp; Gear" />
+  </div>
 </details>
 
 <br/>
